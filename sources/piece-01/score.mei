@@ -91,6 +91,14 @@
                <p>Set the score definition (P0005)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0005)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -140,11 +148,11 @@
                      <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="4">
                         <label xml:id="scoreDef-1-label-1">Violino</label>
                      </staffDef>
-                     <staffDef xml:id="scoreDef-1-staffDef-2" n="2" lines="5" clef.shape="F" clef.line="4" meter.count="3" meter.unit="4">
-                        <label xml:id="scoreDef-1-label-2">Violoncello</label>
+                     <staffDef xml:id="scoreDef-1-staffDef-2" n="2" lines="5" clef.shape="C" clef.line="3" meter.count="6" meter.unit="8">
+                        <label xml:id="scoreDef-1-label-2">Viola</label>
                      </staffDef>
-                     <staffDef xml:id="scoreDef-1-staffDef-3" n="3" lines="5" clef.shape="C" clef.line="3" meter.count="6" meter.unit="8">
-                        <label xml:id="scoreDef-1-label-3">Viola</label>
+                     <staffDef xml:id="scoreDef-1-staffDef-3" n="3" lines="5" clef.shape="F" clef.line="4" meter.count="3" meter.unit="4">
+                        <label xml:id="scoreDef-1-label-3">Violoncello</label>
                      </staffDef>
                   </staffGrp>
                </scoreDef>
@@ -157,20 +165,20 @@
                            <note xml:id="n2" dur="4" oct="5" pname="d"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-3" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-3" n="1">
-                           <note xml:id="n7" dur="4" oct="3" pname="c"/>
-                           <note xml:id="n8" dur="8" oct="3" pname="e"/>
-                           <note xml:id="n9" dur="8" oct="3" pname="c"/>
-                           <note xml:id="n10" dur="4" oct="2" pname="b"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-2" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-2" n="1">
                            <note xml:id="n3" dur="8" oct="4" pname="e"/>
                            <note xml:id="n4" dur="8" oct="4" pname="g"/>
                            <note xml:id="n5" dur="8" oct="4" pname="g"/>
                            <note xml:id="n6" dur="4" dots="1" oct="4" pname="e"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-3" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-3" n="1">
+                           <note xml:id="n7" dur="4" oct="3" pname="c"/>
+                           <note xml:id="n8" dur="8" oct="3" pname="e"/>
+                           <note xml:id="n9" dur="8" oct="3" pname="c"/>
+                           <note xml:id="n10" dur="4" oct="2" pname="b"/>
                         </layer>
                      </staff>
                   </measure>
@@ -183,18 +191,18 @@
                            <note xml:id="n17" dur="4" oct="5" pname="c"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-7" n="2" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-6" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-6" n="1">
+                           <note xml:id="n18" dur="4" dots="1" oct="4" pname="g"/>
+                           <note xml:id="n19" dur="4" dots="1" oct="4" pname="f"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-7" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-7" n="1">
                            <note xml:id="n20" dur="4" oct="2" pname="a"/>
                            <note xml:id="n21" dur="8" oct="2" pname="g"/>
                            <note xml:id="n22" dur="8" oct="2" pname="a"/>
                            <note xml:id="n23" dur="4" oct="2" pname="g"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-6" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-6" n="1">
-                           <note xml:id="n18" dur="4" dots="1" oct="4" pname="g"/>
-                           <note xml:id="n19" dur="4" dots="1" oct="4" pname="f"/>
                         </layer>
                      </staff>
                   </measure>
@@ -207,17 +215,17 @@
                            <note xml:id="n30" dur="4" oct="4" pname="f"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-11" n="2" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-10" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-10" n="1">
+                           <note xml:id="n31" dur="4" dots="1" oct="4" pname="e"/>
+                           <note xml:id="n32" dur="4" dots="1" oct="4" pname="d"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-11" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-11" n="1">
                            <note xml:id="n33" dur="4" dots="1" oct="2" pname="g"/>
                            <note xml:id="n34" dur="8" oct="2" pname="g"/>
                            <note xml:id="n35" dur="4" oct="2" pname="g"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-10" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-10" n="1">
-                           <note xml:id="n31" dur="4" dots="1" oct="4" pname="e"/>
-                           <note xml:id="n32" dur="4" dots="1" oct="4" pname="d"/>
                         </layer>
                      </staff>
                   </measure>
@@ -230,17 +238,17 @@
                            <note xml:id="n42" dur="4" oct="4" pname="g"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-15" n="2" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-14" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-14" n="1">
+                           <note xml:id="n43" dur="4" dots="1" oct="4" pname="c"/>
+                           <note xml:id="n44" dur="4" dots="1" oct="3" pname="b"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-15" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-15" n="1">
                            <note xml:id="n45" dur="4" oct="2" pname="g"/>
                            <note xml:id="n46" dur="4" oct="2" pname="g"/>
                            <note xml:id="n47" dur="4" oct="2" pname="a"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-14" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-14" n="1">
-                           <note xml:id="n43" dur="4" dots="1" oct="4" pname="c"/>
-                           <note xml:id="n44" dur="4" dots="1" oct="3" pname="b"/>
                         </layer>
                      </staff>
                   </measure>
@@ -252,19 +260,19 @@
                            <note xml:id="n52" dur="4" oct="4" pname="f"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-19" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-19" n="1">
-                           <note xml:id="n57" dur="4" dots="1" oct="2" pname="b"/>
-                           <note xml:id="n58" dur="8" oct="3" pname="c"/>
-                           <note xml:id="n59" dur="4" oct="3" pname="e"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-18" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-18" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-18" n="1">
                            <note xml:id="n53" dur="4" oct="3" pname="a"/>
                            <note xml:id="n54" dur="8" oct="3" pname="b"/>
                            <note xml:id="n55" dur="4" oct="4" pname="d"/>
                            <note xml:id="n56" dur="8" oct="4" pname="c"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-19" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-19" n="1">
+                           <note xml:id="n57" dur="4" dots="1" oct="2" pname="b"/>
+                           <note xml:id="n58" dur="8" oct="3" pname="c"/>
+                           <note xml:id="n59" dur="4" oct="3" pname="e"/>
                         </layer>
                      </staff>
                   </measure>
@@ -287,18 +295,18 @@
                            <note xml:id="n77" dur="4" oct="4" pname="g"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-23" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-23" n="1">
-                           <note xml:id="n82" dur="2" oct="3" pname="e"/>
-                           <note xml:id="n83" dur="4" oct="3" pname="c"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-22" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-22" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-22" n="1">
                            <note xml:id="n78" dur="4" oct="4" pname="f"/>
                            <note xml:id="n79" dur="8" oct="4" pname="e"/>
                            <note xml:id="n80" dur="4" oct="4" pname="f"/>
                            <note xml:id="n81" dur="8" oct="4" pname="d"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-23" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-23" n="1">
+                           <note xml:id="n82" dur="2" oct="3" pname="e"/>
+                           <note xml:id="n83" dur="4" oct="3" pname="c"/>
                         </layer>
                      </staff>
                   </measure>
@@ -309,18 +317,18 @@
                            <note xml:id="n89" dur="4" oct="4" pname="f"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-27" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-27" n="1">
-                           <note xml:id="n94" dur="2" oct="2" pname="b"/>
-                           <note xml:id="n95" dur="4" oct="2" pname="a"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-26" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-26" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-26" n="1">
                            <note xml:id="n90" dur="4" oct="4" pname="f"/>
                            <note xml:id="n91" dur="8" oct="4" pname="g"/>
                            <note xml:id="n92" dur="4" oct="4" pname="e"/>
                            <note xml:id="n93" dur="8" oct="4" pname="d"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-27" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-27" n="1">
+                           <note xml:id="n94" dur="2" oct="2" pname="b"/>
+                           <note xml:id="n95" dur="4" oct="2" pname="a"/>
                         </layer>
                      </staff>
                   </measure>
@@ -334,18 +342,18 @@
                            <note xml:id="n101" dur="8" oct="4" pname="f"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-31" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-31" n="1">
-                           <note xml:id="n105" dur="4" oct="2" pname="b"/>
-                           <note xml:id="n106" dur="8" oct="2" pname="g"/>
-                           <note xml:id="n107" dur="8" oct="2" pname="g"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-30" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-30" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-30" n="1">
                            <note xml:id="n102" dur="4" oct="3" pname="b"/>
                            <note xml:id="n103" dur="8" oct="3" pname="g"/>
                            <note xml:id="n104" dur="8" oct="3" pname="a"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-31" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-31" n="1">
+                           <note xml:id="n105" dur="4" oct="2" pname="b"/>
+                           <note xml:id="n106" dur="8" oct="2" pname="g"/>
+                           <note xml:id="n107" dur="8" oct="2" pname="g"/>
                         </layer>
                      </staff>
                   </measure>
@@ -357,17 +365,17 @@
                            <note xml:id="n113" dur="4" oct="4" pname="a"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-35" n="2" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-34" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-34" n="1">
+                           <note xml:id="n114" dur="4" oct="4" pname="c"/>
+                           <note xml:id="n115" dur="4" oct="3" pname="a"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-35" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-35" n="1">
                            <note xml:id="n116" dur="8" oct="2" pname="g"/>
                            <note xml:id="n117" dur="8" oct="2" pname="g"/>
                            <note xml:id="n118" dur="4" oct="2" pname="g"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-34" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-34" n="1">
-                           <note xml:id="n114" dur="4" oct="4" pname="c"/>
-                           <note xml:id="n115" dur="4" oct="3" pname="a"/>
                         </layer>
                      </staff>
                   </measure>
@@ -379,18 +387,18 @@
                            <note xml:id="n124" dur="4" oct="4" pname="g"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-39" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-39" n="1">
-                           <note xml:id="n128" dur="8" oct="2" pname="g"/>
-                           <note xml:id="n129" dur="8" oct="2" pname="a"/>
-                           <note xml:id="n130" dur="4" oct="2" pname="b"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-38" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-38" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-38" n="1">
                            <note xml:id="n125" dur="8" oct="3" pname="g"/>
                            <note xml:id="n126" dur="8" oct="3" pname="f"/>
                            <note xml:id="n127" dur="4" oct="3" pname="g"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-39" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-39" n="1">
+                           <note xml:id="n128" dur="8" oct="2" pname="g"/>
+                           <note xml:id="n129" dur="8" oct="2" pname="a"/>
+                           <note xml:id="n130" dur="4" oct="2" pname="b"/>
                         </layer>
                      </staff>
                   </measure>
@@ -402,22 +410,23 @@
                            <note xml:id="n135" dur="4" oct="5" pname="c"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-43" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-43" n="1">
-                           <note xml:id="n139" dur="8" oct="2" pname="a"/>
-                           <note xml:id="n140" dur="8" oct="2" pname="g"/>
-                           <note xml:id="n141" dur="4" oct="2" pname="a"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-42" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-42" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-42" n="1">
                            <note xml:id="n136" dur="8" oct="3" pname="f"/>
                            <note xml:id="n137" dur="8" oct="3" pname="f"/>
                            <note xml:id="n138" dur="4" oct="3" pname="g"/>
                         </layer>
                      </staff>
+                     <staff xml:id="u-staff-43" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-43" n="1">
+                           <note xml:id="n139" dur="8" oct="2" pname="a"/>
+                           <note xml:id="n140" dur="8" oct="2" pname="g"/>
+                           <note xml:id="n141" dur="4" oct="2" pname="a"/>
+                        </layer>
+                     </staff>
                   </measure>
                   <sb xml:id="sb-1-13" n="3"/>
+                  <scoreDef xml:id="scoredef-change-2" keysig="1f"/>
                   <measure xml:id="measure-13" n="13" facs="#zone-1-13">
                      <staff xml:id="u-staff-45" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-45" n="1">
@@ -426,18 +435,18 @@
                            <note xml:id="n147" dur="4" oct="4" pname="a"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-47" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-47" n="1">
-                           <note xml:id="n151" dur="8" oct="2" pname="g"/>
-                           <note xml:id="n152" dur="8" oct="2" pname="g"/>
-                           <note xml:id="n153" dur="4" oct="2" pname="b"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-46" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-46" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-46" n="1">
                            <note xml:id="n148" dur="8" oct="3" pname="a"/>
                            <note xml:id="n149" dur="8" oct="3" pname="b"/>
                            <note xml:id="n150" dur="4" oct="4" pname="c"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-47" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-47" n="1">
+                           <note xml:id="n151" dur="8" oct="2" pname="g"/>
+                           <note xml:id="n152" dur="8" oct="2" pname="g"/>
+                           <note xml:id="n153" dur="4" oct="2" pname="b"/>
                         </layer>
                      </staff>
                   </measure>
@@ -449,18 +458,18 @@
                            <note xml:id="n159" dur="4" oct="5" pname="f"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-51" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-51" n="1">
-                           <note xml:id="n163" dur="4" oct="2" pname="a"/>
-                           <note xml:id="n164" dur="8" oct="2" pname="g"/>
-                           <note xml:id="n165" dur="8" oct="2" pname="b"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-50" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-50" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-50" n="1">
                            <note xml:id="n160" dur="8" oct="4" pname="d"/>
                            <note xml:id="n161" dur="8" oct="4" pname="c"/>
                            <note xml:id="n162" dur="4" oct="4" pname="e"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-51" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-51" n="1">
+                           <note xml:id="n163" dur="4" oct="2" pname="a"/>
+                           <note xml:id="n164" dur="8" oct="2" pname="g"/>
+                           <note xml:id="n165" dur="8" oct="2" pname="b"/>
                         </layer>
                      </staff>
                   </measure>
@@ -472,18 +481,18 @@
                            <note xml:id="n170" dur="4" oct="5" pname="e"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-55" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-55" n="1">
-                           <note xml:id="n174" dur="4" oct="3" pname="d"/>
-                           <note xml:id="n175" dur="8" oct="3" pname="f"/>
-                           <note xml:id="n176" dur="8" oct="3" pname="e"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-54" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-54" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-54" n="1">
                            <note xml:id="n171" dur="4" oct="4" pname="d"/>
                            <note xml:id="n172" dur="8" oct="4" pname="e"/>
                            <note xml:id="n173" dur="8" oct="4" pname="d"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-55" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-55" n="1">
+                           <note xml:id="n174" dur="4" oct="3" pname="d"/>
+                           <note xml:id="n175" dur="8" oct="3" pname="f"/>
+                           <note xml:id="n176" dur="8" oct="3" pname="e"/>
                         </layer>
                      </staff>
                   </measure>
@@ -494,16 +503,16 @@
                            <note xml:id="n181" dur="4" oct="5" pname="g"/>
                         </layer>
                      </staff>
-                     <staff xml:id="u-staff-59" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-59" n="1">
-                           <note xml:id="n184" dur="4" oct="3" pname="g"/>
-                           <note xml:id="n185" dur="4" oct="3" pname="a"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-58" n="3" resp="#app-uploaded-encoding">
+                     <staff xml:id="u-staff-58" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-58" n="1">
                            <note xml:id="n182" dur="4" oct="4" pname="c"/>
                            <note xml:id="n183" dur="4" oct="3" pname="b"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="u-staff-59" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u-layer-59" n="1">
+                           <note xml:id="n184" dur="4" oct="3" pname="g"/>
+                           <note xml:id="n185" dur="4" oct="3" pname="a"/>
                         </layer>
                      </staff>
                   </measure>
@@ -703,7 +712,7 @@
                </section>
                <section xml:id="section-2-2" n="2" label="Variation">
                   <sb xml:id="sb-2-8" n="5"/>
-                  <scoreDef xml:id="scoredef-change-2" meter.count="3" meter.unit="4"/>
+                  <scoreDef xml:id="scoredef-change-3" meter.count="3" meter.unit="4"/>
                   <measure xml:id="measure-24" n="8" facs="#zone-2-8">
                      <staff xml:id="u-staff-82" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-82" n="1">
