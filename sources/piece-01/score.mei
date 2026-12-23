@@ -27,6 +27,9 @@
             <application xml:id="app-uploaded-encoding">
                <name>Uploaded encoding</name>
             </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -105,6 +108,14 @@
             </respStmt>
             <changeDesc>
                <p>Set the repeats and endings (P0004)</p>
+            </changeDesc>
+         </change>
+         <change n="9" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Edit in mei-friend (simulated)</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -286,13 +297,27 @@
                   </measure>
                   <measure xml:id="measure-6" n="6" facs="#zone-1-6">
                      <staff xml:id="staff-1" n="1">
-                        <layer xml:id="layer-1" n="1"/>
+                        <layer xml:id="layer-1" n="1">
+                           <note dur="4" oct="4" pname="a" xml:id="e-measure-6-1-1"/>
+                           <note dur="4" oct="5" pname="c" xml:id="e-measure-6-1-2"/>
+                           <note dur="4" oct="5" pname="e" xml:id="e-measure-6-1-3"/>
+                        </layer>
                      </staff>
                      <staff xml:id="staff-2" n="2">
-                        <layer xml:id="layer-2" n="1"/>
+                        <layer xml:id="layer-2" n="1">
+                           <note dur="4" oct="3" pname="f" xml:id="e-measure-6-2-1"/>
+                           <note dur="8" oct="3" pname="f" xml:id="e-measure-6-2-2"/>
+                           <note dur="4" oct="3" pname="f" xml:id="e-measure-6-2-3"/>
+                           <note dur="8" oct="3" pname="f" xml:id="e-measure-6-2-4"/>
+                        </layer>
                      </staff>
                      <staff xml:id="staff-3" n="3">
-                        <layer xml:id="layer-3" n="1"/>
+                        <layer xml:id="layer-3" n="1">
+                           <note dur="4" oct="3" pname="c" xml:id="e-measure-6-3-1"/>
+                           <note dur="8" oct="2" pname="b" xml:id="e-measure-6-3-2"/>
+                           <note dur="8" oct="2" pname="a" xml:id="e-measure-6-3-3"/>
+                           <note dur="4" oct="2" pname="b" xml:id="e-measure-6-3-4"/>
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-7" n="7" facs="#zone-1-7">
