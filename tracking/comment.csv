@@ -1,1 +1,2 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
+,P0002,S0001,fail,1,6,6,,,,,Test: is measure 6 really missing in the encoding?,
