@@ -1,3 +1,3 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 8ae101ca,P0002,S0001,fail,1,6,6,297915765,2026-12-23T21:50:50.577Z,true,,Test: is measure 6 really missing in the encoding?,
-f56c69a6,P0005,S0001,fail,1,13,,297915765,2026-12-23T21:58:05.118Z,,,"Test: a change to one flat is missing at 13, and the Viola stands above the Violoncello on the page.",
+f56c69a6,P0005,S0001,fail,1,13,,297915765,2026-12-23T21:58:05.118Z,true,,"Test: a change to one flat is missing at 13, and the Viola stands above the Violoncello on the page.",
